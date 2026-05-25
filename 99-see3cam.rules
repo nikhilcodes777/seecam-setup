@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2560", ATTRS{idProduct}=="c128", RUN+="/usr/local/bin/camtrigger /dev/%k"
